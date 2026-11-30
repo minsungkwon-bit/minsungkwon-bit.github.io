@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T10:55:39",
+  "generated_at": "2026-11-30T09:11:17",
   "lines": [
     {
       "key": "slow",
       "name": "Mr. Slow: Late Night K-Indie & Chill R&B",
       "tracks": 200,
       "counted": 200,
-      "total_views": 667031295,
-      "avg_views": 3335156,
-      "median_views": 343658,
-      "max_views": 182525131,
+      "total_views": 678872669,
+      "avg_views": 3394363,
+      "median_views": 343907,
+      "max_views": 182736106,
       "avg_length_sec": 191,
-      "total_delta7d": 10991841,
+      "total_delta7d": 10496096,
       "top_by_views": [
         {
           "videoId": "8yXGI3kcLsw",
           "title": "Supernatural",
           "artist": "NewJeans",
-          "views": 182525131,
+          "views": 182736106,
           "lengthSeconds": 191,
           "published": "2024-06-20"
         },
@@ -25,7 +25,7 @@
           "videoId": "LP0lRsckX1A",
           "title": "인사",
           "artist": "범진(BUMJIN)",
-          "views": 125924571,
+          "views": 126059644,
           "lengthSeconds": 216,
           "published": "2023-08-07"
         },
@@ -33,7 +33,7 @@
           "videoId": "QT1Da26s-UA",
           "title": "Sunsets With You",
           "artist": "Cliff, Yden",
-          "views": 39512641,
+          "views": 39527019,
           "lengthSeconds": 254,
           "published": "2022-07-17"
         },
@@ -41,7 +41,7 @@
           "videoId": "-_r_Y5nuHlo",
           "title": "1:05",
           "artist": "The Black Skirts",
-          "views": 39329936,
+          "views": 39399064,
           "lengthSeconds": 240,
           "published": "2021-01-18"
         },
@@ -49,7 +49,7 @@
           "videoId": "E5BLkMGxDgQ",
           "title": "Forever Has Always Been",
           "artist": "Redoor",
-          "views": 36072542,
+          "views": 36208908,
           "lengthSeconds": 237,
           "published": "2024-02-29"
         },
@@ -57,7 +57,7 @@
           "videoId": "NOlIxr8ygcI",
           "title": "Love over hip hop, money over love (feat. Basick)",
           "artist": "noahjooda",
-          "views": 29967741,
+          "views": 30014841,
           "lengthSeconds": 234,
           "published": "2022-03-13"
         },
@@ -65,7 +65,7 @@
           "videoId": "P5laZHzlaqM",
           "title": "New Day",
           "artist": "폴킴",
-          "views": 28160039,
+          "views": 28208839,
           "lengthSeconds": 242,
           "published": "2024-03-02"
         },
@@ -73,25 +73,25 @@
           "videoId": "c9HvbzvcAJE",
           "title": "Everlasting",
           "artist": "N.Flying",
-          "views": 18318179,
+          "views": 18350481,
           "lengthSeconds": 257,
           "published": "2025-05-28"
+        },
+        {
+          "videoId": "HCefnNBtCd8",
+          "title": "It's Gone",
+          "artist": "PATEKO, Jayci Yucca, Kid Wine",
+          "views": 15319151,
+          "lengthSeconds": 269,
+          "published": "2021-07-25"
         },
         {
           "videoId": "r0ArFI0CXr8",
           "title": "Promise",
           "artist": "Wonstein",
-          "views": 11679315,
+          "views": 11715736,
           "lengthSeconds": 188,
           "published": "2026-01-16"
-        },
-        {
-          "videoId": "iRNxBLK_PVk",
-          "title": "Alone (feat. SOLE(쏠), 다운(Dvwn) & Dvwn)",
-          "artist": "Cosmic Boy",
-          "views": 10536174,
-          "lengthSeconds": 200,
-          "published": "2023-07-31"
         }
       ],
       "top_by_growth": [
@@ -99,164 +99,164 @@
           "videoId": "1EoSuiE3cJE",
           "title": "Love Again (feat. ZENA of RESCENE)",
           "artist": "HANHAE, Moon Se Yoon",
-          "views": 798027,
+          "views": 1012069,
           "lengthSeconds": 195,
           "published": "2026-11-23",
-          "delta7d": 785272,
-          "growth7d": 6156.58
+          "delta7d": 999314,
+          "growth7d": 7834.68
         },
         {
           "videoId": "yQS7e0QNJqw",
           "title": "Magic Word (feat. by me)",
           "artist": "entoy",
-          "views": 99564,
+          "views": 114969,
           "lengthSeconds": 169,
           "published": "2026-11-20",
-          "delta7d": 81597,
-          "growth7d": 454.15
+          "delta7d": 97002,
+          "growth7d": 539.89
         },
         {
-          "videoId": "EP5g15MzGHA",
-          "title": "Not Like Lovin’ Me (Nine to Six : Original Television Soundtrack)",
-          "artist": "SAN",
-          "views": 271866,
-          "lengthSeconds": 177,
-          "published": "2026-11-18",
-          "delta7d": 213069,
-          "growth7d": 362.38
-        },
-        {
-          "videoId": "5ghQDVzhbS4",
-          "title": "Late Night",
-          "artist": "DIVE",
-          "views": 647206,
-          "lengthSeconds": 226,
-          "published": "2026-11-13",
-          "delta7d": 503520,
-          "growth7d": 350.43
+          "videoId": "_5CoiWHtO88",
+          "title": "Porto (feat. Yooin)",
+          "artist": "Norwegian Wood",
+          "views": 565,
+          "lengthSeconds": 159,
+          "published": "2026-11-28",
+          "delta7d": 455,
+          "growth7d": 413.64
         },
         {
           "videoId": "QIR2PKYVO9E",
           "title": "First Snow (feat. CHOIEO & Mabinc)",
           "artist": "SUDI",
-          "views": 28187,
+          "views": 46001,
           "lengthSeconds": 166,
           "published": "2026-11-23",
-          "delta7d": 18815,
-          "growth7d": 200.76
+          "delta7d": 36629,
+          "growth7d": 390.83
         },
         {
           "videoId": "cS7xovz4DH0",
           "title": "Like You",
           "artist": "Yim Siwan",
-          "views": 343365,
+          "views": 435924,
           "lengthSeconds": 171,
           "published": "2026-11-24",
-          "delta7d": 220043,
-          "growth7d": 178.43
+          "delta7d": 312602,
+          "growth7d": 253.48
         },
         {
-          "videoId": "c4g5HayOKN4",
-          "title": "Before Sunrise",
-          "artist": "Isaac Hong",
-          "views": 91775,
-          "lengthSeconds": 191,
-          "published": "2026-11-19",
-          "delta7d": 58811,
-          "growth7d": 178.41
-        },
-        {
-          "videoId": "LOLXD85SThc",
-          "title": "Do you know (2026 Version)",
-          "artist": "SOMEDAY",
-          "views": 1750395,
-          "lengthSeconds": 244,
-          "published": "2026-11-17",
-          "delta7d": 1064342,
-          "growth7d": 155.14
+          "videoId": "5ghQDVzhbS4",
+          "title": "Late Night",
+          "artist": "DIVE",
+          "views": 789374,
+          "lengthSeconds": 226,
+          "published": "2026-11-13",
+          "delta7d": 534644,
+          "growth7d": 209.89
         },
         {
           "videoId": "GhciMYi0eoE",
           "title": "Love Me Love Me",
           "artist": "보라미유",
-          "views": 239420,
+          "views": 280552,
           "lengthSeconds": 238,
           "published": "2026-11-24",
-          "delta7d": 140647,
-          "growth7d": 142.39
+          "delta7d": 181779,
+          "growth7d": 184.04
         },
         {
-          "videoId": "eTOnRAaWIIw",
-          "title": "Us",
-          "artist": "Isaac Hong",
-          "views": 132800,
-          "lengthSeconds": 221,
-          "published": "2026-11-19",
-          "delta7d": 76305,
-          "growth7d": 135.07
+          "videoId": "XpjikOMa1uM",
+          "title": "Tu tu tu (Way tu you)",
+          "artist": "Chung Subin, Lee Wonseok",
+          "views": 12271,
+          "lengthSeconds": 155,
+          "published": "2026-11-22",
+          "delta7d": 7424,
+          "growth7d": 153.17
+        },
+        {
+          "videoId": "EP5g15MzGHA",
+          "title": "Not Like Lovin’ Me (Nine to Six : Original Television Soundtrack)",
+          "artist": "SAN",
+          "views": 286781,
+          "lengthSeconds": 177,
+          "published": "2026-11-18",
+          "delta7d": 141098,
+          "growth7d": 96.85
+        },
+        {
+          "videoId": "9OE7nhqfo70",
+          "title": "That′s Not It",
+          "artist": "Kim Siwon",
+          "views": 212025,
+          "lengthSeconds": 169,
+          "published": "2026-11-18",
+          "delta7d": 96472,
+          "growth7d": 83.49
         }
       ],
       "top_artists": [
         {
           "name": "Jae Woo AN",
-          "tracks": 7,
-          "views": 1750220
+          "tracks": 8,
+          "views": 1915547
         },
         {
           "name": "안재우",
-          "tracks": 5,
-          "views": 5286171
-        },
-        {
-          "name": "Jehwwn",
-          "tracks": 5,
-          "views": 2723263
+          "tracks": 6,
+          "views": 5454078
         },
         {
           "name": "Sumsher",
           "tracks": 5,
-          "views": 3057578
+          "views": 3060455
+        },
+        {
+          "name": "Jehwwn",
+          "tracks": 5,
+          "views": 2739943
         },
         {
           "name": "ONSEEON",
           "tracks": 4,
-          "views": 892410
+          "views": 906007
         },
         {
           "name": "Cosmic Boy",
           "tracks": 4,
-          "views": 16688118
+          "views": 16707745
         },
         {
           "name": "Ivory",
           "tracks": 4,
-          "views": 255126
-        },
-        {
-          "name": "Blin",
-          "tracks": 3,
-          "views": 956676
-        },
-        {
-          "name": "Kim Siwon",
-          "tracks": 3,
-          "views": 464339
+          "views": 256963
         },
         {
           "name": "nachseol",
           "tracks": 3,
-          "views": 567580
+          "views": 631247
+        },
+        {
+          "name": "Blin",
+          "tracks": 3,
+          "views": 987382
+        },
+        {
+          "name": "PATEKO",
+          "tracks": 3,
+          "views": 19752033
         }
       ],
       "years": {
         "2019": 1,
         "2020": 3,
-        "2021": 5,
+        "2021": 6,
         "2022": 8,
         "2023": 20,
         "2024": 27,
-        "2025": 23,
-        "2026": 113
+        "2025": 24,
+        "2026": 111
       }
     },
     {
@@ -264,18 +264,18 @@
       "name": "Mr. Raw: Alternative Rock, Grunge & Indie Classic",
       "tracks": 200,
       "counted": 200,
-      "total_views": 4417773562,
-      "avg_views": 22088867,
-      "median_views": 1314054,
-      "max_views": 496952450,
+      "total_views": 4427274704,
+      "avg_views": 22136373,
+      "median_views": 1329129,
+      "max_views": 497496799,
       "avg_length_sec": 205,
-      "total_delta7d": 31455655,
+      "total_delta7d": 32860177,
       "top_by_views": [
         {
           "videoId": "nujn6wbr-e8",
           "title": "As It Was",
           "artist": "Harry Styles",
-          "views": 496952450,
+          "views": 497496799,
           "lengthSeconds": 167,
           "published": "2022-05-19"
         },
@@ -283,7 +283,7 @@
           "videoId": "B6GdsRIbTSk",
           "title": "What's Up?",
           "artist": "4 Non Blondes",
-          "views": 345921191,
+          "views": 346194872,
           "lengthSeconds": 296,
           "published": "2018-12-12"
         },
@@ -291,7 +291,7 @@
           "videoId": "cYT325Fe9zU",
           "title": "Freaks",
           "artist": "Surf Curse",
-          "views": 313996435,
+          "views": 314381467,
           "lengthSeconds": 147,
           "published": "2021-05-14"
         },
@@ -299,7 +299,7 @@
           "videoId": "k7kzc3Nof08",
           "title": "I Love You So",
           "artist": "The Walters",
-          "views": 213281600,
+          "views": 213615122,
           "lengthSeconds": 160,
           "published": "2021-10-20"
         },
@@ -307,7 +307,7 @@
           "videoId": "UnuEzP1rDLY",
           "title": "Babydoll",
           "artist": "Dominic Fike",
-          "views": 204288153,
+          "views": 204961251,
           "lengthSeconds": 98,
           "published": "2018-10-14"
         },
@@ -315,7 +315,7 @@
           "videoId": "ulRXvH8VOl8",
           "title": "Wake Me up When September Ends",
           "artist": "Green Day",
-          "views": 185339119,
+          "views": 185484627,
           "lengthSeconds": 286,
           "published": "2015-08-28"
         },
@@ -323,7 +323,7 @@
           "videoId": "sgj04v5sDm4",
           "title": "Chasing Cars",
           "artist": "Snow Patrol",
-          "views": 141981126,
+          "views": 142150362,
           "lengthSeconds": 268,
           "published": "2018-12-18"
         },
@@ -331,7 +331,7 @@
           "videoId": "d11xns8lE4w",
           "title": "Take Me Out",
           "artist": "Franz Ferdinand",
-          "views": 136618298,
+          "views": 136762764,
           "lengthSeconds": 237,
           "published": "2015-08-11"
         },
@@ -339,7 +339,7 @@
           "videoId": "iGbPR36zGx4",
           "title": "Wherever You Will Go",
           "artist": "The Calling",
-          "views": 125076921,
+          "views": 125228663,
           "lengthSeconds": 209,
           "published": "2015-09-23"
         },
@@ -347,7 +347,7 @@
           "videoId": "rubpIfLPzvU",
           "title": "The Middle",
           "artist": "Jimmy Eat World",
-          "views": 124815722,
+          "views": 124960163,
           "lengthSeconds": 166,
           "published": "2019-01-31"
         }
@@ -357,153 +357,153 @@
           "videoId": "-ftRNHxhQQs",
           "title": "lights out!",
           "artist": "Capital Soiree",
-          "views": 1563,
+          "views": 1736,
           "lengthSeconds": 175,
           "published": "2026-11-19",
-          "delta7d": 949,
-          "growth7d": 154.56
-        },
-        {
-          "videoId": "B6eop7Tw6es",
-          "title": "We Have No Time",
-          "artist": "Hangsung",
-          "views": 87452,
-          "lengthSeconds": 175,
-          "published": "2026-11-16",
-          "delta7d": 47886,
-          "growth7d": 121.03
-        },
-        {
-          "videoId": "tc538XFBcg0",
-          "title": "Letting Go",
-          "artist": "Rehash",
-          "views": 18052,
-          "lengthSeconds": 191,
-          "published": "2026-10-25",
-          "delta7d": 8324,
-          "growth7d": 85.57
+          "delta7d": 1122,
+          "growth7d": 182.74
         },
         {
           "videoId": "MqGzkv2ctGs",
           "title": "figure it out",
           "artist": "dyego",
-          "views": 42712,
+          "views": 53023,
           "lengthSeconds": 130,
           "published": "2026-11-12",
-          "delta7d": 17162,
-          "growth7d": 67.17
+          "delta7d": 27473,
+          "growth7d": 107.53
         },
         {
-          "videoId": "ByN_mBIukUk",
-          "title": "Pretend",
-          "artist": "Passion Mango",
-          "views": 20905,
-          "lengthSeconds": 133,
+          "videoId": "tc538XFBcg0",
+          "title": "Letting Go",
+          "artist": "Rehash",
+          "views": 19727,
+          "lengthSeconds": 191,
           "published": "2026-10-25",
-          "delta7d": 7811,
-          "growth7d": 59.65
-        },
-        {
-          "videoId": "zj90HzazmRU",
-          "title": "my love is yours",
-          "artist": "Blood Nose",
-          "views": 746765,
-          "lengthSeconds": 73,
-          "published": "2026-09-08",
-          "delta7d": 268253,
-          "growth7d": 56.06
+          "delta7d": 7745,
+          "growth7d": 64.64
         },
         {
           "videoId": "dZ8zTPBKXCk",
           "title": "Autumn Afternoon",
           "artist": "Jigoooo Radio",
-          "views": 27274,
+          "views": 28822,
           "lengthSeconds": 153,
           "published": "2026-10-01",
-          "delta7d": 9581,
-          "growth7d": 54.15
+          "delta7d": 11129,
+          "growth7d": 62.9
         },
         {
-          "videoId": "pE1HcVeB9kI",
-          "title": "starting again",
-          "artist": "after june",
-          "views": 116422,
-          "lengthSeconds": 128,
-          "published": "2026-10-01",
-          "delta7d": 40354,
-          "growth7d": 53.05
+          "videoId": "ByN_mBIukUk",
+          "title": "Pretend",
+          "artist": "Passion Mango",
+          "views": 23322,
+          "lengthSeconds": 133,
+          "published": "2026-10-25",
+          "delta7d": 8709,
+          "growth7d": 59.6
         },
         {
-          "videoId": "BXKfLqpp3DI",
-          "title": "Coastlines",
-          "artist": "Sunrise Academy",
-          "views": 112598,
-          "lengthSeconds": 186,
-          "published": "2026-10-22",
-          "delta7d": 37079,
-          "growth7d": 49.1
+          "videoId": "sdUly3gYiJw",
+          "title": "Lights Out",
+          "artist": "NELL",
+          "views": 140546,
+          "lengthSeconds": 272,
+          "published": "2026-11-19",
+          "delta7d": 47749,
+          "growth7d": 51.46
         },
         {
           "videoId": "wk-ViKHqnkc",
           "title": "Heke",
           "artist": "NELL",
-          "views": 136155,
+          "views": 143518,
           "lengthSeconds": 277,
           "published": "2026-11-19",
-          "delta7d": 40068,
-          "growth7d": 41.7
+          "delta7d": 47431,
+          "growth7d": 49.36
+        },
+        {
+          "videoId": "zj90HzazmRU",
+          "title": "my love is yours",
+          "artist": "Blood Nose",
+          "views": 813057,
+          "lengthSeconds": 73,
+          "published": "2026-09-08",
+          "delta7d": 254760,
+          "growth7d": 45.63
+        },
+        {
+          "videoId": "PJC0mHMC5fI",
+          "title": "Green Eyes (Want It All)",
+          "artist": "swim school",
+          "views": 215544,
+          "lengthSeconds": 229,
+          "published": "2025-10-30",
+          "delta7d": 63930,
+          "growth7d": 42.17
+        },
+        {
+          "videoId": "pE1HcVeB9kI",
+          "title": "starting again",
+          "artist": "after june",
+          "views": 123395,
+          "lengthSeconds": 128,
+          "published": "2026-10-01",
+          "delta7d": 36278,
+          "growth7d": 41.64
         }
       ],
       "top_artists": [
         {
           "name": "The Strokes",
           "tracks": 12,
-          "views": 189789847
+          "views": 189980677
         },
         {
           "name": "Pearl Jam",
           "tracks": 3,
-          "views": 61711211
+          "views": 61782152
         },
         {
           "name": "Sunrise Academy",
           "tracks": 3,
-          "views": 604124
+          "views": 615392
         },
         {
           "name": "The Colliflowers",
           "tracks": 2,
-          "views": 310658
+          "views": 321281
         },
         {
           "name": "The Black Skirts",
           "tracks": 2,
-          "views": 111976440
+          "views": 112157634
         },
         {
           "name": "Red Hot Chili Peppers",
           "tracks": 2,
-          "views": 119954216
+          "views": 120104695
         },
         {
           "name": "Far Caspian",
           "tracks": 2,
-          "views": 9568535
+          "views": 9573035
         },
         {
           "name": "The Symposium",
           "tracks": 2,
-          "views": 934475
+          "views": 938022
         },
         {
           "name": "Strings & Heart",
           "tracks": 2,
-          "views": 3607460
+          "views": 3665954
         },
         {
           "name": "NELL",
           "tracks": 2,
-          "views": 267354
+          "views": 284064
         }
       ],
       "years": {
@@ -527,18 +527,18 @@
       "name": "Mr. Low: Deep Focus — Classical, Ambient & Synth Instrumentals",
       "tracks": 101,
       "counted": 101,
-      "total_views": 150264447,
-      "avg_views": 1487766,
-      "median_views": 364869,
-      "max_views": 18603183,
+      "total_views": 150922288,
+      "avg_views": 1494280,
+      "median_views": 367150,
+      "max_views": 18643790,
       "avg_length_sec": 151,
-      "total_delta7d": 2384905,
+      "total_delta7d": 2364865,
       "top_by_views": [
         {
           "videoId": "7E_bYFk5h7g",
           "title": "Nocturne P 2 No. 8 in C minor",
           "artist": "Serkmusic",
-          "views": 18603183,
+          "views": 18643790,
           "lengthSeconds": 190,
           "published": "2023-03-07"
         },
@@ -546,7 +546,7 @@
           "videoId": "bFNq9iS4Xn4",
           "title": "i was only temporary",
           "artist": "my head is empty",
-          "views": 16032262,
+          "views": 16055436,
           "lengthSeconds": 99,
           "published": "2023-10-19"
         },
@@ -554,7 +554,7 @@
           "videoId": "9AuzJ2GBCGw",
           "title": "Debussy: Rêverie",
           "artist": "Ólafur Järvinen",
-          "views": 11470957,
+          "views": 11497639,
           "lengthSeconds": 335,
           "published": "2022-08-31"
         },
@@ -562,7 +562,7 @@
           "videoId": "P7GUkYg1BAo",
           "title": "(dream)",
           "artist": "salvia palth",
-          "views": 8278979,
+          "views": 8311963,
           "lengthSeconds": 85,
           "published": "2024-03-25"
         },
@@ -570,7 +570,7 @@
           "videoId": "16N4OjhjZAE",
           "title": "Stuff We Did",
           "artist": "Michael Giacchino",
-          "views": 8124897,
+          "views": 8131408,
           "lengthSeconds": 133,
           "published": "2018-07-23"
         },
@@ -578,7 +578,7 @@
           "videoId": "31IpgnLkk0w",
           "title": "Beanie - Piano Version",
           "artist": "Penguin Piano",
-          "views": 7621854,
+          "views": 7663717,
           "lengthSeconds": 86,
           "published": "2025-01-14"
         },
@@ -586,7 +586,7 @@
           "videoId": "34V3Fj1Bcy4",
           "title": "190311-01",
           "artist": "Hideyuki Hashimoto",
-          "views": 5910985,
+          "views": 5915156,
           "lengthSeconds": 183,
           "published": "2024-02-28"
         },
@@ -594,7 +594,7 @@
           "videoId": "UtkIWqISreY",
           "title": "Nocturnes, Op. 9: No. 2 in E-Flat Major. Andante",
           "artist": "Arthur Rubinstein, Frédéric Chopin",
-          "views": 5239808,
+          "views": 5243928,
           "lengthSeconds": 261,
           "published": "2017-01-25"
         },
@@ -602,7 +602,7 @@
           "videoId": "plOVjSHkOME",
           "title": "Hermione",
           "artist": "Maxence Cyrin",
-          "views": 5130757,
+          "views": 5144634,
           "lengthSeconds": 108,
           "published": "2024-09-26"
         },
@@ -610,7 +610,7 @@
           "videoId": "fsDZqNLBfNo",
           "title": "Rue des trois frères",
           "artist": "Fabrizio Paterlini",
-          "views": 4306974,
+          "views": 4332570,
           "lengthSeconds": 111,
           "published": "2017-02-20"
         }
@@ -620,153 +620,153 @@
           "videoId": "7Qwc6rbAPFM",
           "title": "Beanie",
           "artist": "Piano Glow",
-          "views": 1406,
+          "views": 1670,
           "lengthSeconds": 168,
           "published": "2026-11-16",
-          "delta7d": 1107,
-          "growth7d": 370.23
-        },
-        {
-          "videoId": "QSqVRNWGlKI",
-          "title": "Mrs Magic (orchestral-version)",
-          "artist": "JST",
-          "views": 1345053,
-          "lengthSeconds": 203,
-          "published": "2026-07-06",
-          "delta7d": 261711,
-          "growth7d": 24.16
-        },
-        {
-          "videoId": "BM5GRws55KI",
-          "title": "Schubert: 6 German Dances, D. 820: No. 5 in B-Flat Major",
-          "artist": "Mitsuko Uchida, Franz Schubert",
-          "views": 58889,
-          "lengthSeconds": 85,
-          "published": "2018-07-30",
-          "delta7d": 8499,
-          "growth7d": 16.87
-        },
-        {
-          "videoId": "RER4vMCA77I",
-          "title": "À Paris le 30 décembre",
-          "artist": "Luca minor",
-          "views": 564303,
-          "lengthSeconds": 134,
-          "published": "2023-12-06",
-          "delta7d": 70219,
-          "growth7d": 14.21
+          "delta7d": 1045,
+          "growth7d": 167.2
         },
         {
           "videoId": "RE8HEWOfT5o",
           "title": "Rachmaninoff: Variations on a Theme of Corelli, Op. 42: Var. 9. Un poco più mosso",
           "artist": "Yekwon Sunwoo, Sergei Rachmaninoff",
-          "views": 66582,
+          "views": 73086,
           "lengthSeconds": 66,
           "published": "2023-09-11",
-          "delta7d": 7553,
-          "growth7d": 12.8
+          "delta7d": 14057,
+          "growth7d": 23.81
+        },
+        {
+          "videoId": "QSqVRNWGlKI",
+          "title": "Mrs Magic (orchestral-version)",
+          "artist": "JST",
+          "views": 1418632,
+          "lengthSeconds": 203,
+          "published": "2026-07-06",
+          "delta7d": 263479,
+          "growth7d": 22.81
+        },
+        {
+          "videoId": "BM5GRws55KI",
+          "title": "Schubert: 6 German Dances, D. 820: No. 5 in B-Flat Major",
+          "artist": "Mitsuko Uchida, Franz Schubert",
+          "views": 61038,
+          "lengthSeconds": 85,
+          "published": "2018-07-30",
+          "delta7d": 8835,
+          "growth7d": 16.92
+        },
+        {
+          "videoId": "RER4vMCA77I",
+          "title": "À Paris le 30 décembre",
+          "artist": "Luca minor",
+          "views": 588591,
+          "lengthSeconds": 134,
+          "published": "2023-12-06",
+          "delta7d": 74699,
+          "growth7d": 14.54
         },
         {
           "videoId": "By4ANjISKn0",
           "title": "Sometimes You Forget",
           "artist": "Other Nothing",
-          "views": 1196278,
+          "views": 1224915,
           "lengthSeconds": 64,
           "published": "2022-10-02",
-          "delta7d": 134766,
-          "growth7d": 12.7
-        },
-        {
-          "videoId": "Vjbuf_oNaqs",
-          "title": "the last time you fell into my arms",
-          "artist": "GAKHED",
-          "views": 71574,
-          "lengthSeconds": 88,
-          "published": "2026-09-20",
-          "delta7d": 7230,
-          "growth7d": 11.24
+          "delta7d": 120541,
+          "growth7d": 10.91
         },
         {
           "videoId": "cGwg3YIoE1Y",
           "title": "Where the Mountain Meets the Ocean",
           "artist": "Brad Oberhofer",
-          "views": 123052,
+          "views": 126128,
           "lengthSeconds": 84,
           "published": "2022-09-08",
-          "delta7d": 11260,
-          "growth7d": 10.07
+          "delta7d": 11152,
+          "growth7d": 9.7
         },
         {
-          "videoId": "D6_euMJ2Na8",
-          "title": "comfort chain (ambient version)",
-          "artist": "Icy, unveil",
-          "views": 321741,
-          "lengthSeconds": 76,
-          "published": "2026-01-01",
-          "delta7d": 24749,
-          "growth7d": 8.33
+          "videoId": "Vjbuf_oNaqs",
+          "title": "the last time you fell into my arms",
+          "artist": "GAKHED",
+          "views": 73090,
+          "lengthSeconds": 88,
+          "published": "2026-09-20",
+          "delta7d": 6383,
+          "growth7d": 9.57
         },
         {
           "videoId": "3VlRv-IInuw",
           "title": "Duskglow",
           "artist": "Oscar Kowalski",
-          "views": 103223,
+          "views": 104872,
           "lengthSeconds": 96,
           "published": "2026-09-10",
-          "delta7d": 7624,
-          "growth7d": 7.97
+          "delta7d": 6872,
+          "growth7d": 7.01
+        },
+        {
+          "videoId": "0Q9KG_XdND4",
+          "title": "past",
+          "artist": "Tatsuro Yokoyama",
+          "views": 615183,
+          "lengthSeconds": 98,
+          "published": "2021-10-22",
+          "delta7d": 39899,
+          "growth7d": 6.94
         }
       ],
       "top_artists": [
         {
           "name": "Frédéric Chopin",
           "tracks": 5,
-          "views": 6093955
+          "views": 6102626
         },
         {
           "name": "Johann Sebastian Bach",
           "tracks": 3,
-          "views": 1522791
+          "views": 1524112
         },
         {
           "name": "Ólafur Arnalds",
           "tracks": 3,
-          "views": 948889
+          "views": 949605
         },
         {
           "name": "Vangelis",
           "tracks": 3,
-          "views": 2421654
+          "views": 2424123
         },
         {
           "name": "Max Richter",
           "tracks": 2,
-          "views": 2325957
+          "views": 2328061
         },
         {
           "name": "Håvard Gimse",
           "tracks": 2,
-          "views": 1215880
+          "views": 1230175
         },
         {
           "name": "Jean Sibelius",
           "tracks": 2,
-          "views": 1215880
+          "views": 1230175
         },
         {
           "name": "HOYO-MiX",
           "tracks": 2,
-          "views": 5844791
+          "views": 5870803
         },
         {
           "name": "Bruno-Leonardo Gelber",
           "tracks": 2,
-          "views": 18741
+          "views": 18750
         },
         {
           "name": "Franz Liszt",
           "tracks": 2,
-          "views": 982392
+          "views": 984061
         }
       ],
       "years": {
@@ -787,8 +787,8 @@
   ],
   "totals": {
     "tracks": 501,
-    "total_views": 5235069304,
-    "total_delta7d": 44832401
+    "total_views": 5257069661,
+    "total_delta7d": 45721138
   },
   "chart": [
     {
@@ -970,7 +970,13 @@
       "slow": 667031295,
       "raw": 4417773562,
       "low": 150264447
+    },
+    {
+      "date": "2026-11-30",
+      "slow": 678872669,
+      "raw": 4427274704,
+      "low": 150922288
     }
   ],
-  "history_days": 30
+  "history_days": 31
 }
